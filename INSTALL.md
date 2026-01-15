@@ -1,19 +1,12 @@
-### [Foobar](https://foobar.com)
+### [Trudido](https://github.com/dominikmuellr/trudido)
 
-#### Install using Git
+> Trudido comes with built-in Dracula support 💜
 
-If you are a git user, you can install the theme and keep up to date by cloning the repo:
+#### Activate the theme
 
-```bash
-git clone https://github.com/dracula/foobar.git
-```
-
-#### Install manually
-
-Download using the [GitHub `.zip` download](https://github.com/dracula/foobar/archive/main.zip) option and unzip them.
-
-#### Activating theme
-
-1. Do this;
-2. Then that;
-3. Boom! It's working ✨
+1. Open Settings
+2. Navigate to Display & Theme
+3. Disable Dynamic Color if it's enabled
+4. Select Accent Color
+5. Choose Dracula
+6. Done ✨
